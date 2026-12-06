@@ -1,14 +1,18 @@
 package user
 
-import "time"
+import (
+	"aetheris-cloud-go/internal/domain/enums/shared"
+	"time"
+)
 
 type User struct {
-	ID        string   `json:"id"`
-	Email     string   `json:"email"`
-	Password  string   `json:"password"`
-	FirstName string   `json:"first_name"`
-	LastName  string   `json:"last_name"`
-	Avatar    string   `json:"avatar"`
-	CreatedAt time.Time`json:"created_at"`
-	UpdatedAt time.Time`json:"updated_at"`
+	ID            string				   `json:"id"`
+	FirstName 	  string				   `json:"first_name"`
+	LastName      string				   `json:"last_name"`
+	Email         string				   `json:"email"`
+	Password      string				   `json:"password"`
+	Avatar        string				   `json:"avatar"`
+	AccountStatus shared.AccountStatus	   `json:"account_status"`
+	CreatedAt 	  time.Time                `json:"created_at"`
+	UpdatedAt     time.Time                `json:"updated_at"`
 }
